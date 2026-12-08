@@ -1,4 +1,4 @@
-FROM golang:1.27.3@sha256:1ad9754cfcca40bdb57424ff4ad9ca754f5d5e4660944a9b266da90f8a6853a5 AS builder
+FROM golang:1.27.4@sha256:6c84d962396dfb090cedb41e7ec9e9f979888641bb159a317a2bcb11c4f99bd5 AS builder
 # GOPROXY build-arg: dev.sh injects the host's go env GOPROXY; the default
 # proxy.golang.org is unreachable from CN hosts.
 ARG GOPROXY
